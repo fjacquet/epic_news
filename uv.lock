@@ -440,15 +440,15 @@ wheels = [
 
 [[package]]
 name = "composio-crewai"
-version = "0.33.0"
+version = "0.35.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "composio" },
     { name = "crewai" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ac/6b/49b97369313fe24bfc4980d76bfa779f39519d924a1aa38dfe2e5b9ecfc2/composio_crewai-0.33.0.tar.gz", hash = "sha256:7c3906bbab6b13f7fe75a9d11a0af94a31ff685fa559d9bdb5f4645a953f6d58", size = 3641, upload-time = "2026-11-17T15:49:05.489Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/3a/85c956aff59aa9ab1534b9c5e939267d2ab33ace0dd7f660ee9ab056c8b7/composio_crewai-0.35.1.tar.gz", hash = "sha256:5601f5d8376fd7e442c23a85c4ee86e9062f8fa26ccd774e8f5d51662c4ae454", size = 3646, upload-time = "2026-12-02T20:06:07.371Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a0/48/b118a35cf56ae74750ae2bcacad6761a16de6dbcfc324cc1dd2ae64ca1e6/composio_crewai-0.33.0-py3-none-any.whl", hash = "sha256:4fa68c512c5f9d3e5a0ecf70d4775fa6116037e2919fa9b1be55b668e0be9642", size = 3853, upload-time = "2026-11-17T15:48:49.887Z" },
+    { url = "https://files.pythonhosted.org/packages/5b/5e/4b7be6b730216c278a741d5302063a3cfcbf2bd320940231b742026d7103/composio_crewai-0.35.1-py3-none-any.whl", hash = "sha256:c95d3c25cb2a36b878bc02af7984b0d43293b501b3bcc8521bc4488fbd1b6f83", size = 3854, upload-time = "2026-12-02T20:05:52.805Z" },
 ]
 
 [[package]]
