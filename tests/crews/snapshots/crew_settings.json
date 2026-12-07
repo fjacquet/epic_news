@@ -898,7 +898,6 @@
         "timeout": 300,
         "tools": [
           "Read website content",
-          "Search a Youtube Video content",
           "exchange_rates",
           "perplexity_search",
           "scrape_ninja"
@@ -942,7 +941,6 @@
         "timeout": 300,
         "tools": [
           "Read website content",
-          "Search a Youtube Video content",
           "exchange_rates",
           "geoapify_places_search",
           "perplexity_search",
