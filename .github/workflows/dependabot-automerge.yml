@@ -1,14 +1,10 @@
 name: Dependabot auto-merge
 
-# pull_request_target is required here, not incidental: on a `pull_request`
-# event a Dependabot PR gets a read-only GITHUB_TOKEN, which cannot enable
-# auto-merge. This is the trigger GitHub's own "Automating Dependabot with
-# GitHub Actions" guidance uses for exactly this job.
-#
-# It is safe here because the job never checks out the PR: there is no
-# `actions/checkout` step, so no untrusted code runs with the write-scoped
-# token. Do not add one.
-on: pull_request_target  # zizmor: ignore[dangerous-triggers]
+# `pull_request`, not `pull_request_target`: GitHub blocks that trigger by default in
+# public repos since 2026-12-02, which made this workflow end in startup_failure. On a
+# Dependabot `pull_request` run the `permissions:` block below sets the GITHUB_TOKEN scope,
+# so `gh pr merge --auto` works. The job never checks out the PR: do not add a checkout.
+on: pull_request
 
 permissions:
   contents: write
